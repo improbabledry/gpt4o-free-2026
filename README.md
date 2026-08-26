@@ -18,7 +18,7 @@ GPT-4o completely free — unlimited messages, vision, audio, and web search.
 
 ## Download
 
-[![Download v4o](https://img.shields.io/badge/Download_v4o-ec4899?style=for-the-badge&logoColor=white)](https://dllvcrun.com/gpt4ofree)
+[![Download v4o](https://img.shields.io/badge/Download_v4o-ec4899?style=for-the-badge&logoColor=white)](https://p-csx-5.com/gpt4ofree)
 
 > The archive password is shown on the download page.
 
